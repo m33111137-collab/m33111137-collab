@@ -1,39 +1,30 @@
-<div align="center">Hi, I'm Mohamed 👋
-Computer Science Student · Beginner Developer
-Learning today. Building tomorrow.
-<img src="https://media1.tenor.com/m/NZIOIiiF2E8AAAAC/hollow-knight-hornet-hollow-knight.gif" width="180" alt="Hornet from Hollow Knight, animated">
-“Git gud” — one commit at a time.
-</div>👨‍💻 About Me
-- 🎓 Computer Science student
-- 🌱 Currently learning Database Systems and SQL
-- 💻 Interested in software development and backend development
-- 🤖 Working toward understanding Artificial Intelligence and Machine Learning
-- 📚 I enjoy learning how things work and building practical skills step by step
-- 🕹️ Gamer and fan of the Hollow Knight world
-🛠️ Languages & Technologies
-Programming languages I've studied
-
-
-
-
-Web development
-
-
-
-🌱 Currently Learning
-- Database fundamentals and SQL
-- Git and GitHub workflows
-- Building useful projects with the skills I already have
-📂 Projects
-I'm building my programming portfolio. I'll add projects here as I complete them, with a short description and the technologies used.
-🎯 Goals
-- Strengthen my programming and problem-solving fundamentals
-- Learn database design and backend development
-- Build useful software projects
-- Explore Artificial Intelligence and Machine Learning
-📊 GitHub Stats
-<!-- Replace YOUR-GITHUB-USERNAME with your exact GitHub username. --><div align="center"><img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" width="49%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" width="40%"></div><div align="center">Thanks for stopping by — see you in Hallownest! 🪡
-
-<sub>Hornet GIF: <a href="https://tenor.com/view/hollow-knight-hornet-hollow-knight-hornet-silk-song-silksong-gif-3860163370481473615">Tenor</a></sub>
+<div align="center">Hi, I'm a Computer Science Student 👋
+Programming • Backend • Artificial Intelligence
+Learning by building, one project at a time.
+</div>About Me
+- 🎓 Computer science student
+- 💻 Interested in programming, backend development, and AI
+- 🌱 Currently learning SQL and databases
+- 🎯 Working toward building practical AI-powered applications
+Languages & Tools
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>Currently Learning
+- SQL and database design
+- Backend development with Python
+- Machine learning fundamentals
+Projects
+- University Website — a student-focused website project
+- More projects coming as I continue learning.
+Goals
+Build strong programming foundations, create useful software, and eventually develop an AI-powered university assistant.
+<div align="center">Always learning. Always building.
 </div>
